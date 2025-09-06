@@ -4,6 +4,8 @@
 Predicts customer churn using the classic Telco dataset. Includes:
 - Reproducible training (`train_churn.py`)
 - Web app for single/batch predictions (`app.py`)
+##LINK
+https://evjfacfceuv5jminjhj9pq.streamlit.app/
 
 ## Quickstart
 ```bash
@@ -12,3 +14,4 @@ pip install -r requirements.txt
 # Put dataset at: data/WA_Fn-UseC_-Telco-Customer-Churn.csv
 python train_churn.py            # trains and saves artifacts/
 streamlit run app.py             # runs the UI
+
